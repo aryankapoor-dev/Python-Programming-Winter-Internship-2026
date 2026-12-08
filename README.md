@@ -4,17 +4,14 @@
 
 ### A hands-on Python programming journey covering fundamentals, problem-solving, and practical implementation.
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,vscode,github,git" />
-</p>
+![Python](https://skillicons.dev/icons?i=python,vscode,github,git)
 
-<p>
-<img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/Google-Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white">
-<img src="https://img.shields.io/badge/Organization-YuvaIntern-7626FF?style=flat-square">
-<img src="https://img.shields.io/badge/Program-Winter%20Internship-FF6B35?style=flat-square">
-<img src="https://img.shields.io/badge/Week%201-Completed-success?style=flat-square">
-</p>
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google-Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
+![Organization](https://img.shields.io/badge/Organization-YuvaIntern-7626FF?style=flat-square)
+![Program](https://img.shields.io/badge/Program-Winter%20Internship-FF6B35?style=flat-square)
+![Week 1](https://img.shields.io/badge/Week%201-Completed-success?style=flat-square)
+![Week 2](https://img.shields.io/badge/Week%202-Completed-success?style=flat-square)
 
 </div>
 
@@ -33,10 +30,12 @@ Each task is designed to strengthen my understanding of Python concepts and buil
 ## 🎯 Learning Objectives
 
 - 🐍 Understand Python fundamentals and syntax.
-- 📦 Work with variables and built-in data types.
+- 📦 Work with variables, built-in data types, and lists.
 - 🔀 Implement conditional statements and decision-making.
+- 🔁 Use for and while loops for repetitive operations.
 - ⌨️ Handle user input and program output.
 - 🧮 Perform arithmetic operations and calculations.
+- 🎲 Generate random values using Python modules.
 - 🧠 Develop logical thinking through practical programming tasks.
 
 ---
@@ -45,8 +44,7 @@ Each task is designed to strengthen my understanding of Python concepts and buil
 
 ### 📅 Week 1 — Python Basics
 
-<details open>
-<summary><b>View Week 1 Assignments</b> — <i>Completed</i></summary>
+**Status:** ✅ Completed
 
 | Task | Assignment | Concepts Practiced |
 |:---:|---|---|
@@ -54,11 +52,11 @@ Each task is designed to strengthen my understanding of Python concepts and buil
 | 02 | Simple Calculator | User Input, Arithmetic Operators, Conditional Logic |
 | 03 | Student Marks Calculator | Arithmetic Operations, Percentage, Grade Classification |
 
-#### 📝 Task 01 — Introduction to Python
+**📝 Task 01 — Introduction to Python**
 
 Explored fundamental Python concepts, including variables, data types, and conditional statements.
 
-#### 🧮 Task 02 — Simple Python Calculator
+**🧮 Task 02 — Simple Python Calculator**
 
 Developed an interactive calculator capable of performing:
 
@@ -69,7 +67,7 @@ Developed an interactive calculator capable of performing:
 - Division-by-zero error handling
 - Invalid operator handling
 
-#### 🎓 Task 03 — Student Marks & Grade Calculator
+**🎓 Task 03 — Student Marks & Grade Calculator**
 
 Created a program that accepts marks in five subjects and calculates:
 
@@ -77,15 +75,56 @@ Created a program that accepts marks in five subjects and calculates:
 - Overall percentage
 - Final grade (A, B, C, D, or Fail)
 
-</details>
+**Notebook:** `Week_1_Python_Basics.ipynb`
+
+[![Open Week 1 Notebook](https://img.shields.io/badge/Open%20Week%201%20Notebook-Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/1Z3FP_F9QJUUC4B7clpVqQeU_ZpXreAA0?usp=sharing)
+
+---
+
+### 📅 Week 2 — Loops and Lists
+
+**Status:** ✅ Completed
+
+| Task | Assignment | Concepts Practiced |
+|:---:|---|---|
+| 01 | Multiplication Table | For Loop, Iteration, User Input |
+| 02 | Student Marks Analysis | Lists, Indexing, Built-in Functions, Loops |
+| 03 | Number Guessing Game | While Loop, Random Module, Conditional Logic |
+
+**🔢 Task 01 — Multiplication Table Using For Loop**
+
+Developed a Python program that accepts a number from the user and displays its multiplication table from 1 to 10 using a `for` loop.
+
+**🎓 Task 02 — Student Marks Analysis Using Lists**
+
+Created a program that stores the names and marks of 10 students in separate lists and calculates:
+
+- Topper and highest marks
+- Lowest scorer and lowest marks
+- Class average
+- Number of students scoring above average
+
+**🎲 Task 03 — Number Guessing Game**
+
+Built an interactive number guessing game using Python's `random` module and a `while` loop.
+
+The program:
+
+- Generates a random number between 1 and 100.
+- Accepts guesses from the player.
+- Displays "Too high" or "Too low" hints.
+- Counts the number of attempts.
+- Ends when the correct number is guessed.
+
+**Notebook:** `Week_2_Python_Loops_and_Lists.ipynb`
+
+[![Open Week 2 Notebook](https://img.shields.io/badge/Open%20Week%202%20Notebook-Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/1zekWp_k63vY0mszUJsT9UpFMUycTC629?usp=sharing)
 
 ---
 
 ## 💻 Tech Stack & Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,vscode,github,git" />
-</p>
+![Python](https://skillicons.dev/icons?i=python,vscode,github,git)
 
 | Technology | Purpose |
 |---|---|
@@ -102,26 +141,14 @@ Created a program that accepts marks in five subjects and calculates:
 - ⌨️ Input and Output Operations
 - ➕ Arithmetic Operators
 - 🔀 Conditional Statements (`if`, `elif`, `else`)
-- ⚙️ Type Conversion (`float()`)
+- ⚙️ Type Conversion (`int()`, `float()`)
+- 🔁 For and While Loops
+- 📋 Python Lists and Indexing
+- 🔍 List Operations and Built-in Functions
+- 🎲 Random Number Generation
 - 🛡️ Basic Error Handling
 - 🧮 Mathematical Calculations
 - 🎯 Logical Problem Solving
-
----
-
-## 🚀 Project Notebook
-
-Explore the practical implementation of Week 1 assignments in Google Colab.
-
-<div align="center">
-
-<a href="https://colab.research.google.com/drive/1Z3FP_F9QJUUC4B7clpVqQeU_ZpXreAA0?usp=sharing">
-<img src="https://img.shields.io/badge/Open%20Notebook-Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white">
-</a>
-
-</div>
-
-**Notebook:** `Week_1_Python_Basics.ipynb`
 
 ---
 
@@ -130,7 +157,7 @@ Explore the practical implementation of Week 1 assignments in Google Colab.
 | Week | Focus Area | Status |
 |:---:|---|:---:|
 | Week 01 | Python Basics | ✅ Completed |
-| Week 02 | Loops & Lists | ⏳ Upcoming |
+| Week 02 | Loops & Lists | ✅ Completed |
 | Week 03 | Functions & Dictionaries | ⏳ Upcoming |
 | Week 04 | CSV & Expense Tracker | ⏳ Upcoming |
 
@@ -138,17 +165,9 @@ Explore the practical implementation of Week 1 assignments in Google Colab.
 
 ## 📬 Connect With Me
 
-<p align="left">
-<a href="mailto:aryankapoor1703@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-<a href="https://github.com/aryankapoor-dev">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-</a>
-<a href="https://www.linkedin.com/in/aryankapoor1">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-</p>
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryankapoor1703@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aryankapoor-dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryankapoor1)
 
 ---
 
