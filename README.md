@@ -1,3 +1,4 @@
+
 # 🐍 Python Programming Winter Internship 2026
 
 <div align="center">
@@ -12,6 +13,7 @@
 ![Program](https://img.shields.io/badge/Program-Winter%20Internship-FF6B35?style=flat-square)
 ![Week 1](https://img.shields.io/badge/Week%201-Completed-success?style=flat-square)
 ![Week 2](https://img.shields.io/badge/Week%202-Completed-success?style=flat-square)
+![Week 3](https://img.shields.io/badge/Week%203-Completed-success?style=flat-square)
 
 </div>
 
@@ -30,9 +32,10 @@ Each task is designed to strengthen my understanding of Python concepts and buil
 ## 🎯 Learning Objectives
 
 - 🐍 Understand Python fundamentals and syntax.
-- 📦 Work with variables, built-in data types, and lists.
+- 📦 Work with variables, built-in data types, lists, and dictionaries.
 - 🔀 Implement conditional statements and decision-making.
 - 🔁 Use for and while loops for repetitive operations.
+- ⚙️ Create reusable functions to organise code.
 - ⌨️ Handle user input and program output.
 - 🧮 Perform arithmetic operations and calculations.
 - 🎲 Generate random values using Python modules.
@@ -112,13 +115,62 @@ The program:
 
 - Generates a random number between 1 and 100.
 - Accepts guesses from the player.
-- Displays "Too high" or "Too low" hints.
+- Displays higher or lower hints.
 - Counts the number of attempts.
 - Ends when the correct number is guessed.
 
 **Notebook:** `Week_2_Python_Loops_and_Lists.ipynb`
 
 [![Open Week 2 Notebook](https://img.shields.io/badge/Open%20Week%202%20Notebook-Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/1zekWp_k63vY0mszUJsT9UpFMUycTC629?usp=sharing)
+
+---
+
+### 📅 Week 3 — Functions and Dictionaries
+
+**Status:** ✅ Completed
+
+| Task | Assignment | Concepts Practiced |
+|:---:|---|---|
+| 01 | Functions and Dictionaries | Function Definition, Function Calls, Key-Value Pairs |
+| 02 | Phone Book Application | Dictionaries, Functions, CRUD Operations, While Loop |
+| 03 | Sentence Analysis | String Methods, Word Counting, Dictionary Frequency |
+
+**⚙️ Task 01 — Introduction to Functions and Dictionaries**
+
+Explored Python functions and dictionaries through simple examples.
+
+- Created a function using the `def` keyword.
+- Passed values as function arguments.
+- Stored student information using a dictionary.
+- Accessed dictionary values using their keys.
+
+**📱 Task 02 — Phone Book Using Dictionary and Functions**
+
+Developed a simple command-line phone book application using a dictionary to store contact names and phone numbers.
+
+The program supports:
+
+- Adding a new contact.
+- Searching for an existing contact.
+- Updating a contact's phone number.
+- Deleting a contact.
+- Repeating the menu until the user chooses Exit.
+
+**📝 Task 03 — Sentence Analysis Using Functions**
+
+Created a program that accepts a sentence and performs basic text analysis.
+
+The program:
+
+- Counts the total number of words.
+- Identifies the longest word.
+- Counts the frequency of each word.
+- Uses a function to organise the analysis.
+- Uses a dictionary to store word frequencies.
+
+**Notebook:** `Week_3_Python_Functions_and_Dictionaries.ipynb`
+
+[![Open Week 3 Notebook](https://img.shields.io/badge/Open%20Week%203%20Notebook-Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/1bKdJY8KdvIxcCutaFl7ALNXXlfFpsrM2?usp=sharing)
 
 ---
 
@@ -147,7 +199,11 @@ The program:
 - 🔍 List Operations and Built-in Functions
 - 🎲 Random Number Generation
 - 🛡️ Basic Error Handling
-- 🧮 Mathematical Calculations
+- 🧩 Functions and Function Arguments
+- 📚 Dictionaries and Key-Value Pairs
+- 🔄 Dictionary Operations (Add, Search, Update, Delete)
+- 🔤 String Methods and Sentence Processing
+- 📊 Word Frequency Counting
 - 🎯 Logical Problem Solving
 
 ---
@@ -158,7 +214,7 @@ The program:
 |:---:|---|:---:|
 | Week 01 | Python Basics | ✅ Completed |
 | Week 02 | Loops & Lists | ✅ Completed |
-| Week 03 | Functions & Dictionaries | ⏳ Upcoming |
+| Week 03 | Functions & Dictionaries | ✅ Completed |
 | Week 04 | CSV & Expense Tracker | ⏳ Upcoming |
 
 ---
